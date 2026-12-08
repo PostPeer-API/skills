@@ -6,7 +6,7 @@ PostPeer Skills is a Claude Code plugin for publishing, scheduling, analyzing, a
 
 When the plugin is enabled, Claude prompts for a PostPeer access key in the plugin configuration UI. The field is required and sensitive, so Claude stores it in the platform's secure credential store and supplies it only to the declared PostPeer MCP server. The skills do not read credentials from shell configuration or local files, and users should never paste access keys into chat.
 
-Create or manage an access key in the [PostPeer dashboard](https://postpeer.dev/dashboard). The plugin connects to the hosted [PostPeer MCP endpoint](https://mcp.postpeer.dev/mcp); nothing is installed or executed locally by this plugin.
+Create or manage an access key in the [PostPeer dashboard](https://postpeer.dev/dashboard). The plugin uses the [PostPeer MCP endpoint for Claude](https://mcp.postpeer.dev/mcp/claude).
 
 ## Included skills
 
@@ -47,7 +47,7 @@ Publishing, deleting posts, disconnecting accounts, and notification changes aff
 | PostPeer account and access key | Required for authenticated MCP operations; configured securely when the plugin is enabled |
 | Hosted PostPeer MCP | Outbound HTTPS to `mcp.postpeer.dev` is required for live operations |
 | PostPeer API | The hosted MCP server communicates with `api.postpeer.dev` on the user's behalf |
-| Social-platform authorization | Required for each platform the user connects or publishes to; OAuth completes in the account owner's browser, while Bluesky requires an app password rather than the main password |
+| Social-platform authorization | Account owners complete OAuth in their browser. Connect Bluesky through the PostPeer dashboard before publishing from Claude. |
 | Local media | Used only when the user asks to publish a local asset; PostPeer returns a temporary upload URL |
 | Webhook endpoint or email recipient | Required only when the user asks to configure lifecycle notifications; webhook destinations must use HTTPS |
 

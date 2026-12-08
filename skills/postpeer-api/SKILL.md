@@ -24,13 +24,12 @@ The names below are exposed by PostPeer's hosted MCP documentation and implement
 
 - Posts: `create_post`, `list_posts`, `get_post`, `delete_post`.
 - Scheduling: `list_scheduled_posts`, `cancel_scheduled_post`, `reschedule_post`.
-- Connections: `get_oauth_url`, `connect_bluesky`, `list_integrations`, `disconnect_integration`.
+- Connections: `get_oauth_url`, `list_integrations`, `disconnect_integration`.
 - Profiles: `create_profile`, `list_profiles`, `get_profile`, `update_profile`, `delete_profile`.
 - Analytics: `get_analytics` and the platform-specific analytics tools returned by the server.
 - Platforms: `list_platforms`, `get_pinterest_boards`, `get_tiktok_creator_info`, and other platform helpers returned by the server.
 - Media: `create_media_upload`, plus media-management tools returned by the server.
-- AI helpers: `ai_write_content`, `ai_generate_image`.
-- BYOK apps: `create_app`, `list_apps`, `get_app`, `update_app`, `delete_app`.
+- BYOK apps: `list_apps`, `get_app`, `delete_app`.
 - Notifications: `test_notification`, `create_notification`, `list_notifications`, `get_notification`, `update_notification`, `delete_notification`.
 
 When a capability is not listed here, discover it from the connected PostPeer server instead of inventing a tool name or request shape.

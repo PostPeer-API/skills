@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "postpeer-skills",
   "displayName": "PostPeer Skills",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "PostPeer skills and a hosted MCP connector for social publishing, scheduling, account connections, analytics, and webhooks.",
   "author": {
     "name": "PostPeer",

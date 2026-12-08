@@ -2,7 +2,7 @@
   "mcpServers": {
     "postpeer": {
       "type": "http",
-      "url": "https://mcp.postpeer.dev/mcp",
+      "url": "https://mcp.postpeer.dev/mcp/claude",
       "headers": {
         "Authorization": "Bearer ${user_config.postpeer_api_key}"
       }
